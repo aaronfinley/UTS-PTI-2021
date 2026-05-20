@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Data Makanan</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+
+    <body onload="Read()">
+
+    <div class="center">
+        <h2 class="center mtop"><strong>DATA MAKANAN</strong></h2>
+
+        <div>
+            <table>
+                <thead>
+                    <tr class="font-bold">
+                        <th>No</th>
+                        <th>Nama Makanan</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableOrder">
+                </tbody>
+            </table>
+        </div>
+
+        <div class="center mtop">
+            <form id="addFood">
+                <input type="text" required autocomplete="off" id="name" placeholder="Silahkan input menu makanan disini..">
+                <button type="submit" class="button-add">Add to Table</button>
+            </form>
+        </div>
+
+        <div class="center mtop">
+            <button type="submit" id="muncul-rfood" class="random">Choose today's menu randomly</button>
+        </div>
+        
+        <div id="rfood-modal" class="modal">
+            <div class="random-modal">
+                <div class="modal-header">
+                    <h2 class="center">Menu Anda Hari Ini</h2>
+                </div>
+                <table>
+                    <thead>
+                        <tr class="font-bold">
+                            <th>Breakfast</th>
+                            <th>Lunch</th>
+                            <th>Dinner</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="rfood-table">
+
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="submit" onclick="Read()" class="button-delete mtop">Close</button>
+            </div>
+        </div>
+
+        <div id="edit-modal" class="modal">
+        </div>
+
+    </div>
+
+
+    <script type="text/javascript" src="script.js"></script>
+    </body>
+
+    <div class="footer">
+        <p class="center">Created By: Aaron Finley - 00000043587</p>
+    </div>
+</html>

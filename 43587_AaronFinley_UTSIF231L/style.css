@@ -1,0 +1,271 @@
+body
+{
+    background-color: #4169E1;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+form
+{
+    margin: auto;
+    max-width: 80%;
+    text-align: center;
+}
+
+h2
+{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:rgb(255, 196, 0);
+    margin: auto;
+    max-width: 70%;
+    text-align: center;
+}
+
+.footer
+{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    color: white;
+    text-align: center;
+    background-color: #FF6347;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.font-bold
+{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.center
+{
+    text-align: center;
+    width: 100%;
+}
+
+.mtop
+{
+    margin-top: 30px;
+}
+
+.m-edit
+{
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+table
+{
+    background-color: white;
+    border-collapse: collapse;
+    width: 70%;
+    padding: 0;
+    margin: auto;
+    border-spacing: 0;
+    margin-top: 50px;
+}
+
+table tr
+{
+    border: 1px solid #ddd;
+    padding: 5px;
+}
+
+table th, table td
+{
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 10px;
+}
+
+table th
+{
+    background-color: rgb(255, 196, 0);
+    color: rgb(46, 7, 90);
+}
+
+@media screen and (max-width: 600px)
+{
+    table
+    {
+        border: 0;
+    }
+
+    table thead
+    {
+        display: none;
+    }
+
+    table tr
+    {
+        margin-bottom: 10px;
+        display: block;
+        border-bottom: 2px solid #ddd;
+    }
+
+    table td 
+    {
+        display: block;
+        text-align: right;
+        font-size: 13px;
+        border-bottom: 1px dotted #ccc;
+    }
+
+    table td:last-child
+    {
+        border-bottom: 0;
+    }
+
+    table td:before 
+    {
+        content: attr(data-label);
+        float: left;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+}
+
+.button-edit
+{
+    background-color: #008CBA;
+    border: none;
+    color: white;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.button-edit:hover
+{
+    background-color: rgb(19, 216, 223);
+    color: rgb(30, 21, 63);
+}
+
+.button-delete
+{
+    background-color: rgb(153, 24, 24);
+    border: none;
+    color: white;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.button-delete:hover
+{
+    background-color: rgb(237, 81, 34);
+    color: rgb(56, 26, 32);
+}
+
+.button-add
+{
+    background-color: rgb(35, 209, 26);
+    border: none;
+    color: white;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.button-add:hover
+{
+    background-color: rgb(120, 208, 115);
+    color: rgb(128, 2, 2);
+}
+
+input
+{
+    border-style: solid;
+    border-color: black;
+    height: 30px;
+    width: 40%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.8);
+  }
+  
+.modal-content {
+    background-color: #e5ff00;
+    margin: 20% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    border-radius: 10px;
+}
+  
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+  
+.close:hover 
+{
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.random
+{
+    background-color: #7111c0;
+    border-radius: 12px;
+    border: 2px solid red;
+    color: white;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.random:hover
+{
+    background-color: #c001ff;
+    color: rgb(128, 2, 2);
+    border: 2px solid rgb(14, 253, 14);
+}
+
+.modal-header 
+{
+    padding: 2px 16px;
+    background-color: #5cb85c;
+    color: white;
+}
+
+.random-modal {
+    background-color: #7FFFD4;
+    margin: auto;
+    margin-top: 170px;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    border-radius: 10px;
+}
